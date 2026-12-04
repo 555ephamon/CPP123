@@ -4,16 +4,16 @@ using UnityEngine;
 
 public class Life : Pickup
 { 
-    [SerializeField] private int lifeAmount = 1;
     private Rigidbody2D rb;
     
     public override void OnPickup(GameObject interactor)
     {
-        PlayerController player = interactor.GetComponent<PlayerController>();
-        if (player=null)
-        {
-            player.lives += lifeAmount;
-        }
+        //PlayerController player = interactor.GetComponent<PlayerController>();
+        //if (player=null)
+        //{
+        //    player.lives += lifeAmount;
+        //}
+        //GameManager.Instance.lives++;
     }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created

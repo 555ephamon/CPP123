@@ -22,7 +22,7 @@ public class SimplePickup : MonoBehaviour
                 case PickupType.Health:
                     //C++ style
                     //controller.SetLives(controller.GetLives() +1
-                    controller.lives++;
+                    GameManager.Instance.lives++;
                     break;
 
 
